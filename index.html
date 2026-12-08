@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MuneebTech | Online Web Development Services - Sialkot</title>
+  <meta name="description" content="Custom websites, e-commerce stores, and web applications built by Syed Muneeb Haider at MuneebTech." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="#" class="logo">Muneeb<span>Tech</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#packages">Packages</a>
+      <a href="#order">Submit Project</a>
+      <a href="#faq">FAQ</a>
+      <button type="button" class="btn-outline" onclick="openModal('authModal')">Login / Signup</button>
+      <button type="button" class="btn-primary" onclick="openModal('paymentModal')">Pay / Invoice</button>
+    </nav>
+    <button type="button" class="menu-toggle" onclick="toggleMenu()">&#9776;</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <span class="badge">MuneebTech Digital Agency • Sialkot, Pakistan</span>
+    <h1>Professional Websites Built to Grow Your Business</h1>
+    <p>From responsive business websites to full-stack e-commerce platforms — share your project requirements online and launch fast on modern cloud infrastructure.</p>
+    <div class="hero-actions">
+      <a href="#order" class="btn-primary">Submit Project Requirements</a>
+      <a href="#packages" class="btn-outline">View Packages</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <h2>Our Web Development Services</h2>
+    <p class="section-sub">Clean code, fast loading speed, and mobile-first designs tailored to your exact workflow.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Business & Portfolio Websites</h3>
+        <p>Modern multi-page websites for companies, clinics, factories, and personal brands in Sialkot and worldwide.</p>
+        <ul>
+          <li>Mobile & Tablet Responsive</li>
+          <li>Custom Domain & SSL Setup</li>
+          <li>Direct WhatsApp & Email Leads</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>E-Commerce Online Stores</h3>
+        <p>Sell your products online with clean product catalogs, shopping cart, and order tracking.</p>
+        <ul>
+          <li>Product Categories & Search</li>
+          <li>Cash on Delivery & Online Payment Flow</li>
+          <li>Admin Order Management</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Custom Web Applications</h3>
+        <p>Database-backed portals, appointment systems, and management dashboards built with modern technologies.</p>
+        <ul>
+          <li>User Authentication & Dashboards</li>
+          <li>Relational Database Integration</li>
+          <li>Automated Email Notifications</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages Table & Cards -->
+  <section id="packages" class="section dark">
+    <h2>Transparent Pricing Packages</h2>
+    <p class="section-sub">Choose a ready package or submit custom requirements below.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Starter Website</h3>
+        <p class="price">PKR 15,000</p>
+        <p>Ideal for startups, portfolios, and local businesses launching online.</p>
+        <ul>
+          <li>Up to 3 Responsive Pages</li>
+          <li>Contact & Inquiry Form</li>
+          <li>Free Vercel Hosting Setup</li>
+        </ul>
+        <button type="button" class="btn-outline full-btn" onclick="selectPackage('Starter Website (PKR 15,000)')">Select Starter</button>
+      </div>
+      <div class="card featured">
+        <span class="tag">Most Popular</span>
+        <h3>Business Pro</h3>
+        <p class="price">PKR 35,000</p>
+        <p>Complete business website with custom UI, SEO setup, and lead capture.</p>
+        <ul>
+          <li>Up to 7 Custom Pages</li>
+          <li>On-Page SEO & Fast Speed</li>
+          <li>Email + WhatsApp Integration</li>
+        </ul>
+        <button type="button" class="btn-primary full-btn" onclick="selectPackage('Business Pro (PKR 35,000)')">Select Business Pro</button>
+      </div>
+      <div class="card">
+        <h3>E-Commerce / Full-Stack</h3>
+        <p class="price">PKR 60,000+</p>
+        <p>Full online store or custom web app with database and admin panel.</p>
+        <ul>
+          <li>User Login & Dashboard</li>
+          <li>Payment Gateway Integration</li>
+          <li>Database & Admin Controls</li>
+        </ul>
+        <button type="button" class="btn-outline full-btn" onclick="selectPackage('E-Commerce / Full-Stack (PKR 60,000+)')">Select Full-Stack</button>
+      </div>
+    </div>
+
+    <!-- Package Comparison Table (Syllabus Concept: HTML Table) -->
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Starter</th>
+            <th>Business Pro</th>
+            <th>Full-Stack</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Delivery Time</td>
+            <td>3 – 5 Days</td>
+            <td>7 – 10 Days</td>
+            <td>2 – 3 Weeks</td>
+          </tr>
+          <tr>
+            <td>Mobile Responsive</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Custom Domain & HTTPS</td>
+            <td>Included</td>
+            <td>Included</td>
+            <td>Included</td>
+          </tr>
+          <tr>
+            <td>Database & User Login</td>
+            <td>No</td>
+            <td>Optional</td>
+            <td>Included</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Project Requirements & Email Contact Form -->
+  <section id="order" class="section">
+    <h2>Submit Your Project Requirements</h2>
+    <p class="section-sub">Fill in your details below. Your requirements will be sent directly to MuneebTech via email.</p>
+
+    <!-- Replace YOUR_EMAIL@gmail.com with your real email for live FormSubmit delivery -->
+    <form id="projectForm" class="order-form" action="https://formsubmit.co/24019065030@skt.umt.edu.pk" method="POST">
+      <input type="hidden" name="_subject" value="New Website Order Inquiry - MuneebTech!" />
+      <input type="hidden" name="_captcha" value="false" />
+
+      <label for="clientName">Full Name / Company Name</label>
+      <input type="text" id="clientName" name="name" placeholder="e.g., Ali Raza / Sialkot Sports Co." required />
+
+      <label for="clientEmail">Email Address</label>
+      <input type="email" id="clientEmail" name="email" placeholder="e.g., client@example.com" required />
+
+      <label for="clientPhone">WhatsApp / Phone Number</label>
+      <input type="tel" id="clientPhone" name="phone" placeholder="e.g., +92 300 1234567" required />
+
+      <label for="servicePackage">Selected Package / Service</label>
+      <select id="servicePackage" name="package">
+        <option value="Starter Website (PKR 15,000)">Starter Website (PKR 15,000)</option>
+        <option value="Business Pro (PKR 35,000)">Business Pro (PKR 35,000)</option>
+        <option value="E-Commerce / Full-Stack (PKR 60,000+)">E-Commerce / Full-Stack (PKR 60,000+)</option>
+        <option value="Custom Requirement">Custom Requirement</option>
+      </select>
+
+      <label for="budget">Estimated Budget & Deadline</label>
+      <input type="text" id="budget" name="budget_deadline" placeholder="e.g., PKR 30,000 — Need within 10 days" required />
+
+      <label for="requirements">Project Requirements & Features Needed</label>
+      <textarea id="requirements" name="message" rows="5" placeholder="Describe pages needed, reference websites, login/payment features, etc..." required></textarea>
+
+      <button type="submit" class="btn-primary">Send Requirements via Email</button>
+      <p id="formStatus" class="status-msg"></p>
+    </form>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section dark">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h4>How do I start my website project?</h4>
+        <p>Submit your project requirements in the form above. We review your scope, confirm the quote, and start development after a 50% advance payment.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Which payment methods do you accept?</h4>
+        <p>We accept JazzCash, EasyPaisa, SadaPay / NayaPay, and Direct Bank Transfer (Meezan / HBL). Click "Pay / Invoice" in the top menu to view payment options.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Will my website work on mobile phones?</h4>
+        <p>Yes, every website built by MuneebTech is tested across mobile, tablet, and desktop screens before launch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>MuneebTech</strong> — Founded by Syed Muneeb Haider | Sialkot, Pakistan</p>
+    <p class="small-note">Domain: <a href="https://muneebtech.tech">muneebtech.tech</a> • Email: 24019065030@skt.umt.edu.pk</p>
+  </footer>
+
+  <!-- MODAL 1: Client Login & Signup (Frontend Demo Portal) -->
+  <div id="authModal" class="modal">
+    <div class="modal-box">
+      <span class="close-btn" onclick="closeModal('authModal')">&times;</span>
+      <h3 id="authTitle">Client Portal Login</h3>
+      <p class="modal-note">Demo Client Portal (Frontend Preview)</p>
+      <form id="authForm">
+        <div id="signupNameGroup" style="display: none;">
+          <label for="authName">Full Name</label>
+          <input type="text" id="authName" placeholder="Enter your full name" />
+        </div>
+        <label for="authEmail">Email Address</label>
+        <input type="email" id="authEmail" placeholder="Enter your email" required />
+        <label for="authPass">Password</label>
+        <input type="password" id="authPass" placeholder="Enter password" required />
+        <button type="submit" class="btn-primary full-btn" id="authSubmitBtn">Login</button>
+      </form>
+      <p id="authMsg" class="status-msg"></p>
+      <p class="switch-link">
+        <span id="authSwitchText">Don't have an account?</span>
+        <a href="javascript:void(0)" onclick="toggleAuthMode()" id="authSwitchBtn">Sign Up</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Payment & Advance Booking Options -->
+  <div id="paymentModal" class="modal">
+    <div class="modal-box">
+      <span class="close-btn" onclick="closeModal('paymentModal')">&times;</span>
+      <h3>Project Advance Payment</h3>
+      <p class="modal-note">Select a payment method to confirm your website order (Demo Checkout).</p>
+      <form id="paymentForm">
+        <label for="payMethod">Payment Method</label>
+        <select id="payMethod">
+          <option value="JazzCash">JazzCash Mobile Account</option>
+          <option value="EasyPaisa">EasyPaisa Mobile Account</option>
+          <option value="Bank Transfer">Bank Transfer (IBAN / Raast)</option>
+          <option value="Debit/Credit Card">Debit / Credit Card</option>
+        </select>
+        <label for="payAmount">Amount (PKR)</label>
+        <input type="number" id="payAmount" placeholder="e.g., 15000" required />
+        <label for="trxId">Transaction ID / Reference</label>
+        <input type="text" id="trxId" placeholder="Enter Trx ID after transfer" required />
+        <button type="submit" class="btn-primary full-btn">Verify Payment</button>
+      </form>
+      <p id="payMsg" class="status-msg"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
